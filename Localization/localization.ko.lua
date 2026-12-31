@@ -1,0 +1,88 @@
+-- koKR
+
+if GetLocale() ~= "koKR" then return end
+
+local L = MMM.L
+
+L["Modern Map Markers"] = "현대적인 지도 표시"
+
+-- World map menus
+L["Filter Markers"]		= "표시 필터"
+L["Find Marker"]		= "표시 찾기"
+L["All Markers"]		= "모든 표시"
+L["Dungeons"]			= "던전"
+L["Raids"]				= "공격대"
+L["World Bosses"]		= "야외 우두머리"
+L["Points of Interest"]	= "관심 지점"
+L["Transport"]			= "교통수단"
+L["Boats"]				= "배"
+L["Zeppelins"]			= "비행선"
+L["Trams"]				= "지하철"
+L["Portals"]			= "차원문"
+L["Transport Faction"]	= "교통수단 진영"
+L["Portal Faction"]		= "차원문 진영"
+L["Show All"]			= "모두 표시"
+
+-- Marker names
+L["Boat to %s"]			  = "%s행 배"
+L["Zeppelin to %s"]		  = "%s행 비행선"
+L["Tram to %s"]			  = "%s행 지하철"
+L["Portal to %s"]		  = "%s행 차원문"
+L["Boats to %s & %s"]	  = "%s 및 %s행 배"
+L["Zeppelins to %s & %s"] = "%s 및 %s행 비행선"
+L["Tram to %s & %s"]	  = "%s 및 %s행 지하철"
+L["Portals to %s & %s"]	  = "%s 및 %s행 차원문"
+L["Emerald Dragon"]		  = "에메랄드 용"
+
+-- Marker hints
+L["Left-click:"]   = "왼쪽 클릭:"
+L["Right-click:"]  = "오른쪽 클릭:"
+L["Click for destinations:"] = "목적지를 보려면 클릭:"
+
+-- Options
+L["World Map"] = "세계 지도"
+L["Markers"] = "표시"
+L["Show Dropdown Menus"] = "드롭다운 메뉴 표시"
+L["Show the Filter Markers and Find Marker menus on the world map."] = "세계 지도에 '표시 필터'와 '표시 찾기' 메뉴를 표시합니다."
+L["Show Hints"] = "도움말 표시"
+L["Show click hints when hovering over markers."] = "표시에 마우스를 올리면 클릭 도움말을 표시합니다."
+L["Show Continent Markers"] = "대륙 표시 보기"
+L["Show markers on the continent maps."] = "대륙 지도에 표시를 보여줍니다."
+L["Marker Size"] = "표시 크기"
+L["Change the size of the markers on the world map."] = "세계 지도에 있는 표시의 크기를 변경합니다."
+
+-- MarkerData.lua text
+L["The Hidden Reach"]	= "숨겨진 길"
+L["Side Entrance"]		= "옆문"
+L["Workshop Entrance"]	= "작업장 입구"
+L["Back Gate"]			= "뒷문"
+L["Back Entrance"]		= "뒤쪽 입구"
+L["Azuregos"]			= "아주어고스"
+L["Doom Lord Kazzak"]	= "파멸의 군주 카자크"
+L["Doomwalker"]			= "파멸의 절단기"
+L["Coilfang Reservoir"]	= "갈퀴송곳니 저수지"
+L["Auchindoun"]			= "아킨둔"
+L["Shattrath"]			= "샤트라스"
+L["Silvermoon"]			= "실버문으로"
+L["Moa'ki Harbor"]		= "모아키 항구"
+L["Unu'pe"]				= "우누페"
+L["Hyjal Summit"]		= "하이잘 정상"
+L["The Underbog"]		= "지하수렁"
+L["The Eye"]			= "눈"
+L["The Ruby Sanctum"]	= "루비 성소"
+L["Foulspore Cavern"]	= "썩은포자 동굴"
+L["The Wicked Grotto"]	= "악의 동굴"
+L["Grom'gol"]			= "그롬골"
+L["Valgarde"]			= "발가드"
+L["Cave of Mam'toth"]	= "맘토스의 동굴"
+L["Den of Sseratus"]	= "세라투스의 동굴"
+L["The Purple Parlor"]	= "화려한 응접실"
+L["The Violet Citadel"]	= "보랏빛 성채"
+L["Crusaders' Coliseum"]= "십자군 원형경기장"
+L["Orb of Translocation"] = "순간이동의 보주"
+L["Chamber of the Aspects"] = "위상의 방"
+L["Old Hillsbrad Foothills"] = "옛 힐스브래드 구릉지"
+L["Inside The Pit of Narjun"] = "나르준의 구덩이 내부"
+L["Inside The Pools of Vision"] = "예언의 웅덩이 내부"
+L["Silvermoon to Ruins of Lordaeron"] = "실버문에서 로데론의 폐허까지"
+L["Ruins of Lordaeron to Silvermoon"] = "로데론의 폐허에서 실버문까지"

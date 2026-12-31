@@ -1,0 +1,88 @@
+-- ruRU
+
+if GetLocale() ~= "ruRU" then return end
+
+local L = MMM.L
+
+L["Modern Map Markers"] = "Современные метки карты"
+
+-- World map menus
+L["Filter Markers"]		= "Фильтр меток"
+L["Find Marker"]		= "Поиск метки"
+L["All Markers"]		= "Все метки"
+L["Dungeons"]			= "Подземелья"
+L["Raids"]				= "Рейды"
+L["World Bosses"]		= "Мировые боссы"
+L["Points of Interest"]	= "Интересные места"
+L["Transport"]			= "Транспорт"
+L["Boats"]				= "Корабли"
+L["Zeppelins"]			= "Дирижабли"
+L["Trams"]				= "Подземные поезда"
+L["Portals"]			= "Порталы"
+L["Transport Faction"]	= "Фракция транспорта"
+L["Portal Faction"]		= "Фракция порталов"
+L["Show All"]			= "Показать все"
+
+-- Marker names
+L["Boat to %s"]			  = "Корабль: %s"
+L["Zeppelin to %s"]		  = "Дирижабль: %s"
+L["Tram to %s"]			  = "Подземный поезд: %s"
+L["Portal to %s"]		  = "Портал: %s"
+L["Boats to %s & %s"]	  = "Корабли: %s и %s"
+L["Zeppelins to %s & %s"] = "Дирижабли: %s и %s"
+L["Tram to %s & %s"]	  = "Подземный поезд: %s и %s"
+L["Portals to %s & %s"]	  = "Порталы: %s и %s"
+L["Emerald Dragon"]		  = "Изумрудный дракон"
+
+-- Marker hints
+L["Left-click:"]   = "Левый клик:"
+L["Right-click:"]  = "Правый клик:"
+L["Click for destinations:"] = "Нажмите, чтобы увидеть пункты назначения:"
+
+-- Options
+L["World Map"] = "Карта мира"
+L["Markers"] = "Метки"
+L["Show Dropdown Menus"] = "Показывать выпадающие меню"
+L["Show the Filter Markers and Find Marker menus on the world map."] = "Показывать меню «Фильтр меток» и «Поиск метки» на карте мира."
+L["Show Hints"] = "Показывать подсказки"
+L["Show click hints when hovering over markers."] = "Показывать подсказки о действиях мышью при наведении курсора на метки."
+L["Show Continent Markers"] = "Показывать метки на континентах"
+L["Show markers on the continent maps."] = "Показывать метки на картах континентов."
+L["Marker Size"] = "Размер меток"
+L["Change the size of the markers on the world map."] = "Изменить размер меток на карте мира."
+
+-- MarkerData.lua text
+L["The Hidden Reach"]	= "Потайной проход"
+L["Side Entrance"]		= "Боковой вход"
+L["Workshop Entrance"]	= "Вход в мастерскую"
+L["Back Gate"]			= "Задние ворота"
+L["Back Entrance"]		= "Черный ход"
+L["Azuregos"]			= "Азурегос"
+L["Doom Lord Kazzak"]	= "Владыка Судеб Каззак"
+L["Doomwalker"]			= "Судьболом"
+L["Coilfang Reservoir"]	= "Резервуар Кривого Клыка"
+L["Auchindoun"]			= "Аукиндон"
+L["Shattrath"]			= "Шаттрат"
+L["Silvermoon"]			= "Луносвет"
+L["Moa'ki Harbor"]		= "Гавань Моа'ки"
+L["Unu'pe"]				= "Уну'пе"
+L["Hyjal Summit"]		= "Вершина Хиджала"
+L["The Underbog"]		= "Нижетопь"
+L["The Eye"]			= "Око"
+L["The Ruby Sanctum"]	= "Рубиновое святилище"
+L["Foulspore Cavern"]	= "Зловонная пещера"
+L["The Wicked Grotto"]	= "Оскверненный грот"
+L["Grom'gol"]			= "Гром'гол"
+L["Valgarde"]			= "Валгард"
+L["Cave of Mam'toth"]	= "Пещера Мам'тота"
+L["Den of Sseratus"]	= "Нора Шшератуса"
+L["The Purple Parlor"]	= "Аметистовая гостиная"
+L["The Violet Citadel"]	= "Аметистовая цитадель"
+L["Crusaders' Coliseum"]= "Колизей Авангарда"
+L["Orb of Translocation"] = "Сфера транслокации"
+L["Chamber of the Aspects"] = "Драконьи чертоги"
+L["Old Hillsbrad Foothills"] = "Старые предгорья Хилсбрада"
+L["Inside The Pit of Narjun"] = "Внутри Провала Наржуна"
+L["Inside The Pools of Vision"] = "Внутри Прудов Видений"
+L["Silvermoon to Ruins of Lordaeron"] = "Из Луносвета в Руины Лордерона"
+L["Ruins of Lordaeron to Silvermoon"] = "Из Руин Лордерона в Луносвет"

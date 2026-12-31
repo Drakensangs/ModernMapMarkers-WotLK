@@ -1,0 +1,88 @@
+-- esES, esMX
+
+if GetLocale() ~= "esES" and GetLocale() ~= "esMX" then return end
+
+local L = MMM.L
+
+L["Modern Map Markers"] = "Marcadores de mapa modernos"
+
+-- World map menus
+L["Filter Markers"]		= "Filtrar marcadores"
+L["Find Marker"]		= "Buscar marcador"
+L["All Markers"]		= "Todos los marcadores"
+L["Dungeons"]			= "Mazmorras"
+L["Raids"]				= "Bandas"
+L["World Bosses"]		= "Jefes de mundo"
+L["Points of Interest"]	= "Puntos de interés"
+L["Transport"]			= "Transporte"
+L["Boats"]				= "Barcos"
+L["Zeppelins"]			= "Zepelines"
+L["Trams"]				= "Tranvías"
+L["Portals"]			= "Portales"
+L["Transport Faction"]	= "Facción de transporte"
+L["Portal Faction"]		= "Facción de portales"
+L["Show All"]			= "Mostrar todo"
+
+-- Marker names
+L["Boat to %s"]			  = "Barco a %s"
+L["Zeppelin to %s"]		  = "Zepelín a %s"
+L["Tram to %s"]			  = "Tranvía a %s"
+L["Portal to %s"]		  = "Portal a %s"
+L["Boats to %s & %s"]	  = "Barcos a %s y %s"
+L["Zeppelins to %s & %s"] = "Zepelines a %s y %s"
+L["Tram to %s & %s"]	  = "Tranvía a %s y %s"
+L["Portals to %s & %s"]	  = "Portales a %s y %s"
+L["Emerald Dragon"]		  = "Dragón Esmeralda"
+
+-- Marker hints
+L["Left-click:"]   = "Clic izquierdo:"
+L["Right-click:"]  = "Clic derecho:"
+L["Click for destinations:"] = "Haz clic para ver los destinos:"
+
+-- Options
+L["World Map"] = "Mapa del mundo"
+L["Markers"] = "Marcadores"
+L["Show Dropdown Menus"] = "Mostrar menús desplegables"
+L["Show the Filter Markers and Find Marker menus on the world map."] = "Muestra los menús «Filtrar marcadores» y «Buscar marcador» en el mapa del mundo."
+L["Show Hints"] = "Mostrar indicaciones"
+L["Show click hints when hovering over markers."] = "Muestra las acciones de clic al pasar el cursor sobre un marcador."
+L["Show Continent Markers"] = "Mostrar marcadores de continente"
+L["Show markers on the continent maps."] = "Muestra marcadores en los mapas de los continentes."
+L["Marker Size"] = "Tamaño de los marcadores"
+L["Change the size of the markers on the world map."] = "Cambia el tamaño de los marcadores en el mapa del mundo."
+
+-- MarkerData.lua text
+L["The Hidden Reach"]	= "El Tramo Oculto"
+L["Side Entrance"]		= "Entrada lateral"
+L["Workshop Entrance"]	= "Entrada del taller"
+L["Back Gate"]			= "Puerta trasera"
+L["Back Entrance"]		= "Entrada trasera"
+L["Azuregos"]			= "Azuregos"
+L["Doom Lord Kazzak"]	= "Señor Apocalíptico Kazzak"
+L["Doomwalker"]			= "Caminante del Destino"
+L["Coilfang Reservoir"]	= "Reserva Colmillo Torcido"
+L["Auchindoun"]			= "Auchindoun"
+L["Shattrath"]			= "Shattrath"
+L["Silvermoon"]			= "Lunargenta"
+L["Moa'ki Harbor"]		= "Puerto Moa'ki"
+L["Unu'pe"]				= "Unu'pe"
+L["Hyjal Summit"]		= "Cima Hyjal"
+L["The Underbog"]		= "La Sotiénaga"
+L["The Eye"]			= "El Ojo"
+L["The Ruby Sanctum"]	= "El Sagrario Rubí"
+L["Foulspore Cavern"]	= "Gruta de la Espora Fétida"
+L["The Wicked Grotto"]	= "La Gruta Maldita"
+L["Grom'gol"]			= "Grom'gol"
+L["Valgarde"]			= "Valgarde"
+L["Cave of Mam'toth"]	= "Cueva de Mam'toth"
+L["Den of Sseratus"]	= "Cubil de Sseratus"
+L["The Purple Parlor"]	= "El Salón Púrpura"
+L["The Violet Citadel"]	= "La Ciudadela Violeta"
+L["Crusaders' Coliseum"]= "Coliseo de Cruzados"
+L["Orb of Translocation"] = "Orbe de traslado"
+L["Chamber of the Aspects"] = "Cámara de los Aspectos"
+L["Old Hillsbrad Foothills"] = "Antiguas Laderas de Trabalomas"
+L["Inside The Pit of Narjun"] = "Dentro del Foso de Narjun"
+L["Inside The Pools of Vision"] = "Dentro de las Pozas de las Visiones"
+L["Silvermoon to Ruins of Lordaeron"] = "Ciudad de Lunargenta a Ruinas de Lordaeron"
+L["Ruins of Lordaeron to Silvermoon"] = "Ruinas de Lordaeron a Ciudad de Lunargenta"

@@ -1,0 +1,88 @@
+-- zhCN
+
+if GetLocale() ~= "zhCN" then return end
+
+local L = MMM.L
+
+L["Modern Map Markers"] = "现代地图标记"
+
+-- World map menus
+L["Filter Markers"]		= "筛选标记"
+L["Find Marker"]		= "查找标记"
+L["All Markers"]		= "所有标记"
+L["Dungeons"]			= "地下城"
+L["Raids"]				= "团队副本"
+L["World Bosses"]		= "世界首领"
+L["Points of Interest"]	= "兴趣点"
+L["Transport"]			= "交通"
+L["Boats"]				= "船"
+L["Zeppelins"]			= "飞艇"
+L["Trams"]				= "地铁"
+L["Portals"]			= "传送门"
+L["Transport Faction"]	= "交通阵营"
+L["Portal Faction"]		= "传送门阵营"
+L["Show All"]			= "显示全部"
+
+-- Marker names
+L["Boat to %s"]			  = "前往%s的船"
+L["Zeppelin to %s"]		  = "前往%s的飞艇"
+L["Tram to %s"]			  = "前往%s的地铁"
+L["Portal to %s"]		  = "前往%s的传送门"
+L["Boats to %s & %s"]	  = "前往%s和%s的船"
+L["Zeppelins to %s & %s"] = "前往%s和%s的飞艇"
+L["Tram to %s & %s"]	  = "前往%s和%s的地铁"
+L["Portals to %s & %s"]	  = "前往%s和%s的传送门"
+L["Emerald Dragon"]		  = "翡翠巨龙"
+
+-- Marker hints
+L["Left-click:"]   = "左键点击："
+L["Right-click:"]  = "右键点击："
+L["Click for destinations:"] = "点击查看目的地："
+
+-- Options
+L["World Map"] = "世界地图"
+L["Markers"] = "标记"
+L["Show Dropdown Menus"] = "显示下拉菜单"
+L["Show the Filter Markers and Find Marker menus on the world map."] = "在世界地图上显示“筛选标记”和“查找标记”菜单。"
+L["Show Hints"] = "显示提示"
+L["Show click hints when hovering over markers."] = "鼠标悬停在标记上时显示点击提示。"
+L["Show Continent Markers"] = "显示大陆标记"
+L["Show markers on the continent maps."] = "在大陆地图上显示标记。"
+L["Marker Size"] = "标记大小"
+L["Change the size of the markers on the world map."] = "更改世界地图上标记的大小。"
+
+-- MarkerData.lua text
+L["The Hidden Reach"]	= "隐秘通道"
+L["Side Entrance"]		= "侧门"
+L["Workshop Entrance"]	= "车间入口"
+L["Back Gate"]			= "后门"
+L["Back Entrance"]		= "后方入口"
+L["Azuregos"]			= "艾索雷葛斯"
+L["Doom Lord Kazzak"]	= "末日领主卡扎克"
+L["Doomwalker"]			= "末日行者"
+L["Coilfang Reservoir"]	= "盘牙水库"
+L["Auchindoun"]			= "奥金顿"
+L["Shattrath"]			= "沙塔斯"
+L["Silvermoon"]			= "银月城"
+L["Moa'ki Harbor"]		= "莫亚基港口"
+L["Unu'pe"]				= "乌努比"
+L["Hyjal Summit"]		= "海加尔峰"
+L["The Underbog"]		= "幽暗沼泽"
+L["The Eye"]			= "风暴要塞"
+L["The Ruby Sanctum"]	= "红玉圣殿"
+L["Foulspore Cavern"]	= "毒菇洞穴"
+L["The Wicked Grotto"]	= "邪恶洞穴"
+L["Grom'gol"]			= "格罗姆高"
+L["Valgarde"]			= "瓦加德"
+L["Cave of Mam'toth"]	= "犸托斯洞穴"
+L["Den of Sseratus"]	= "西莱图斯之穴"
+L["The Purple Parlor"]	= "紫色天台"
+L["The Violet Citadel"]	= "紫罗兰城堡"
+L["Crusaders' Coliseum"]= "十字军大竞技场"
+L["Orb of Translocation"] = "传送宝珠"
+L["Chamber of the Aspects"] = "守护巨龙之厅"
+L["Old Hillsbrad Foothills"] = "旧希尔斯布莱德丘陵"
+L["Inside The Pit of Narjun"] = "纳尔苏深渊内"
+L["Inside The Pools of Vision"] = "预见之池内"
+L["Silvermoon to Ruins of Lordaeron"] = "银月城至洛丹伦废墟"
+L["Ruins of Lordaeron to Silvermoon"] = "洛丹伦废墟至银月城"

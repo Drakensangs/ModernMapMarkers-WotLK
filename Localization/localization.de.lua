@@ -1,0 +1,88 @@
+-- deDE
+
+if GetLocale() ~= "deDE" then return end
+
+local L = MMM.L
+
+L["Modern Map Markers"] = "Moderne Kartenmarkierungen"
+
+-- World map menus
+L["Filter Markers"]		= "Marker filtern"
+L["Find Marker"]		= "Marker suchen"
+L["All Markers"]		= "Alle Marker"
+L["Dungeons"]			= "Dungeons"
+L["Raids"]				= "Schlachtzüge"
+L["World Bosses"]		= "Weltbosse"
+L["Points of Interest"]	= "Sehenswürdigkeiten"
+L["Transport"]			= "Transport"
+L["Boats"]				= "Schiffe"
+L["Zeppelins"]			= "Zeppeline"
+L["Trams"]				= "Tiefenbahn"
+L["Portals"]			= "Portale"
+L["Transport Faction"]	= "Transport-Fraktion"
+L["Portal Faction"]		= "Portal-Fraktion"
+L["Show All"]			= "Alle anzeigen"
+
+-- Marker names
+L["Boat to %s"]			  = "Schiff nach %s"
+L["Zeppelin to %s"]		  = "Zeppelin nach %s"
+L["Tram to %s"]			  = "Tiefenbahn nach %s"
+L["Portal to %s"]		  = "Portal nach %s"
+L["Boats to %s & %s"]	  = "Schiffe nach %s & %s"
+L["Zeppelins to %s & %s"] = "Zeppeline nach %s & %s"
+L["Tram to %s & %s"]	  = "Tiefenbahn nach %s & %s"
+L["Portals to %s & %s"]	  = "Portale nach %s & %s"
+L["Emerald Dragon"]		  = "Smaragddrache"
+
+-- Marker hints
+L["Left-click:"]   = "Linksklick:"
+L["Right-click:"]  = "Rechtsklick:"
+L["Click for destinations:"] = "Klicken für Reiseziele:"
+
+-- Options
+L["World Map"] = "Weltkarte"
+L["Markers"] = "Marker"
+L["Show Dropdown Menus"] = "Dropdown-Menüs anzeigen"
+L["Show the Filter Markers and Find Marker menus on the world map."] = "Zeigt die Menüs „Marker filtern“ und „Marker suchen“ auf der Weltkarte an."
+L["Show Hints"] = "Hinweise anzeigen"
+L["Show click hints when hovering over markers."] = "Zeigt Klick-Hinweise an, wenn der Mauszeiger über einem Marker ist."
+L["Show Continent Markers"] = "Kontinentmarker anzeigen"
+L["Show markers on the continent maps."] = "Zeigt Marker auf den Kontinentkarten an."
+L["Marker Size"] = "Markergröße"
+L["Change the size of the markers on the world map."] = "Ändert die Größe der Marker auf der Weltkarte."
+
+-- MarkerData.lua text
+L["The Hidden Reach"]	= "Der verborgene Zugang"
+L["Side Entrance"]		= "Seiteneingang"
+L["Workshop Entrance"]	= "Werkstatteingang"
+L["Back Gate"]			= "Hintertor"
+L["Back Entrance"]		= "Hintereingang"
+L["Azuregos"]			= "Azuregos"
+L["Doom Lord Kazzak"]	= "Verdammnislord Kazzak"
+L["Doomwalker"]			= "Verdammniswandler"
+L["Coilfang Reservoir"]	= "Der Echsenkessel"
+L["Auchindoun"]			= "Auchindoun"
+L["Shattrath"]			= "Shattrath"
+L["Silvermoon"]			= "Silbermond"
+L["Moa'ki Harbor"]		= "Hafen Moa'ki"
+L["Unu'pe"]				= "Unu'pe"
+L["Hyjal Summit"]		= "Hyjalgipfel"
+L["The Underbog"]		= "Der Tiefensumpf"
+L["The Eye"]			= "Festung der Stürme"
+L["The Ruby Sanctum"]	= "Das Rubinsanktum"
+L["Foulspore Cavern"]	= "Faulsporenhöhle"
+L["The Wicked Grotto"]	= "Die Tückische Grotte"
+L["Grom'gol"]			= "Grom'gol"
+L["Valgarde"]			= "Valgarde"
+L["Cave of Mam'toth"]	= "Höhle von Mam'toth"
+L["Den of Sseratus"]	= "Bau von Sseratus"
+L["The Purple Parlor"]	= "Der Purpursalon"
+L["The Violet Citadel"]	= "Die Violette Zitadelle"
+L["Crusaders' Coliseum"]= "Kolloseum der Kreuzfahrer"
+L["Orb of Translocation"] = "Translokationskugel"
+L["Chamber of the Aspects"] = "Kammer der Aspekte"
+L["Old Hillsbrad Foothills"] = "Vorgebirge des Alten Hügellands"
+L["Inside The Pit of Narjun"] = "Innerhalb der Grube von Narjun"
+L["Inside The Pools of Vision"] = "Innerhalb der Teiche der Visionen"
+L["Silvermoon to Ruins of Lordaeron"] = "Silbermond nach Ruinen von Lordaeron"
+L["Ruins of Lordaeron to Silvermoon"] = "Ruinen von Lordaeron nach Silbermond"
