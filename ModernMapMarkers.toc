@@ -1,11 +1,36 @@
 ## Interface: 30300
-## Title: |cff7fff7fM|cffffffffodern |cff7fff7fM|cffffffffap |cff7fff7fM|cffffffffarkers
+## Title: ModernMapMarkers
 ## Notes: Shows dungeon, raid, world boss, boat, zeppelin, tram & portal locations on the world map.
+## Title-zhCN: 现代地图标记
+## Notes-zhCN: 在世界地图上显示地下城、团队副本、世界首领、船只、飞艇、地铁和传送门的位置。
+## Title-deDE: Moderne Kartenmarkierungen
+## Notes-deDE: Zeigt die Positionen von Dungeons, Schlachtzügen, Weltbossen, Schiffen, Zeppelinen, der Tiefenbahn und Portalen auf der Weltkarte an.
+## Title-esES: Marcadores de mapa modernos
+## Notes-esES: Muestra las ubicaciones de mazmorras, bandas, jefes del mundo, barcos, zepelines, tranvías y portales en el mapa del mundo.
+## Title-esMX: Marcadores de mapa modernos
+## Notes-esMX: Muestra las ubicaciones de mazmorras, bandas, jefes del mundo, barcos, zepelines, tranvías y portales en el mapa del mundo.
+## Title-frFR: Marqueurs de carte modernes
+## Notes-frFR: Affiche les emplacements des donjons, raids, boss mondiaux, bateaux, zeppelins, tramways et portails sur la carte du monde.
+## Title-koKR: 현대적인 지도 표시
+## Notes-koKR: 세계 지도에 던전, 공격대 던전, 야외 우두머리, 배, 비행선, 지하철 및 차원문의 위치를 표시합니다.
+## Title-ruRU: Современные метки карты
+## Notes-ruRU: Показывает расположение подземелий, рейдов, мировых боссов, кораблей, дирижаблей, подземного поезда и порталов на карте мира.
+## Title-zhTW: 現代地圖標記
+## Notes-zhTW: 在世界地圖上顯示地城、團隊副本、世界首領、船隻、飛艇、地鐵和傳送門的位置。
 ## Author: Drakensangs
-## Version: 3.48
+## Version: 3.49
 ## OptionalDeps: Atlas, AtlasLoot, AtlasQuest, WDM, Questie-335, Mapster, ElvUI
 ## SavedVariablesPerCharacter: ModernMapMarkersDB
 
+Localization\localization.lua
+Localization\localization.cn.lua
+Localization\localization.de.lua
+Localization\localization.es.lua
+Localization\localization.fr.lua
+Localization\localization.ko.lua
+Localization\localization.ru.lua
+Localization\localization.tw.lua
 MarkerData.lua
+MMM_Compat.lua
 ModernMapMarkers.lua
 ModernMapMarkers_UI.lua
