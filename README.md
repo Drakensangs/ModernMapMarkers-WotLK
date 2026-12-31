@@ -1,6 +1,6 @@
 # 🗺️ **ModernMapMarkers** (WotLK 3.3.5a)
 
-ModernMapMarkers is a world map marker addon with the following features:
+**ModernMapMarkers** is a world map marker addon with the following features:
 
  - markers on the world map for dungeons, raids, world bosses, boats, zeppelins, trams & portals
  - dropdown menu to enable/disable marker types and filter transport & portal markers by faction
