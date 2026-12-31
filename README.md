@@ -1,24 +1,18 @@
 # 🗺️ **ModernMapMarkers** (WotLK 3.3.5a)
 
-A lightweight addon that places markers on the world map for dungeons, raids, world bosses, boats, zeppelins, trams & portals.
+ModernMapMarkers is a world map marker addon with the following features:
 
-## ✨ **Features**
-
- Filter Markers dropdown menu. Enable/disable marker types & filter transports and portals by faction.
- 
- Find Marker dropdown menu. Browse markers by continent and type, click any entry to change the map directly to it with a glow, pulse & ping highlight.
-
- Transport navigation. click any transport marker (boat, zeppelin, tram, portal) to instantly change the map to its destination. Dual destination markers show a left/right click hint for each route. Markers with three or more destinations show a dropdown menu listing all destinations.
- 
- **Atlas** & **AtlasQuest** support. Click any dungeon, raid and world boss markers to open up the coresponding Atlas page.
-
- **ElvUI** support. Filter Marker & Find Marker menus are skinned to match ElvUI.
-
- [**WDM-addons**](https://github.com/Trimitor/WDM-addons) & [**WDM-patch**](https://github.com/Trimitor/WDM-patch) support. ModernMapMarkers will switch to a different set of marker coordinates compatible with WDM when the addon is detected. New dungeon & raid markers will also be added to the maps introduced by the Caverns and Mines Map patch. **IMPORTANT**: Both WDM patches (patch-M & patch-N) are required for the markers to be placed properly.
- 
- Type /mmm to enable/disable the world map dropdown menus.
-
- Type /mmm hints to enable/disable transport marker click hints.
+ - markers on the world map for dungeons, raids, world bosses, boats, zeppelins, trams & portals
+ - dropdown menu to enable/disable marker types and filter transport & portal markers by faction
+ - dropdown menu to browse markers by continent and type and change the map to the selected marker with a glow, pulse and ping sound
+ - click any transport marker (boat, zeppelin, tram, portal) to change the map to its destination; dual destination markers show a left/right click hint for each route; markers with three or more destinations show a dropdown menu when clicked, listing all destinations
+ - marker size slider
+ - toggleable continent markers
+ - option to filter default Blizzard Points of Interest on continents (towns & capitals)
+ - [**Atlas**](https://warperia.com/addon-wotlk/atlas/) & [**AtlasQuest**](https://www.curseforge.com/wow/addons/atlas-quest-fan-update/files/442800) support; clicking any dungeon, raid and world boss markers will open the corresponding Atlas page
+ - **ElvUI** [**v6**](https://github.com/ElvUI-WotLK/ElvUI) & [**v7**](https://github.com/Crumdidlyumshis/ElvUI) support; filter marker & find marker menus are skinned to match ElvUI
+ - [**DragonUI**](https://github.com/NeticSoul/DragonUI) support; filter marker & find marker menus are skinned to match DragonUI and are placed properly on the world map
+ - [**WDM-addons**](https://github.com/Trimitor/WDM-addons) & [**WDM-patch**](https://github.com/Trimitor/WDM-patch) support; right clicking a dungeon/raid marker will open the corresponding WDM map; new dungeon & raid markers are added to maps introduced by the Caverns and Mines Map patch
 
 ## 👨‍💻 **Authors**
 
@@ -31,15 +25,16 @@ Drakensangs
 ## 📸 **Screenshots**
 
 <img width="314" height="147" alt="Untitled7" src="https://github.com/user-attachments/assets/de2497be-9a7e-40a4-99da-96bd28759939" />\
-<img width="406" height="535" alt="Untitled3" src="https://github.com/user-attachments/assets/75b34566-2f5e-434d-8d29-5f2d93fd96bb" />
-<img width="219" height="460" alt="Untitled4" src="https://github.com/user-attachments/assets/8e5ae9de-67b1-4e7d-8a85-a21e803ec7c7" />
+<img width="444" height="562" alt="findmarker" src="https://github.com/user-attachments/assets/3e0ee53a-c0dc-4274-b6a2-3a93b16408d8" />
+<img width="245" height="498" alt="filtermarkers" src="https://github.com/user-attachments/assets/12c334ef-c3d5-46f6-86e8-3ebf395e1b22" />
 <img width="729" height="338" alt="Untitled6" src="https://github.com/user-attachments/assets/43540a65-3f4e-49a9-8270-3a1365573f2e" />
 <img width="921" height="269" alt="Untitled6" src="https://github.com/user-attachments/assets/32d29d2a-4088-45ed-9aaa-5ea13ce05c49" />
 <img width="1273" height="863" alt="Untitled9" src="https://github.com/user-attachments/assets/972c6ade-bfc6-414a-8d37-18a089432d58" />
 <img width="1550" height="1030" alt="Untitled8" src="https://github.com/user-attachments/assets/0c0292f2-f335-455e-9e7a-84431b52bf61" />
-<img width="1544" height="908" alt="Untitled1" src="https://github.com/user-attachments/assets/8c0a9855-b148-4b74-912a-adece32c0ef7" />
-<img width="1547" height="911" alt="Untitled2" src="https://github.com/user-attachments/assets/922b7519-cbef-48eb-8e08-9c3b43d82e34" />
-<img width="504" height="647" alt="Untitled5" src="https://github.com/user-attachments/assets/66ab789c-8d60-40f6-9ef5-59fa0b7cfe20" />
+<img width="1615" height="1071" alt="portalsmarker" src="https://github.com/user-attachments/assets/312e452a-82f1-4968-bf5d-9bb6d709d53b" />
+<img width="1607" height="1068" alt="portalsdropdown" src="https://github.com/user-attachments/assets/4406c8d2-4f43-48f8-99b1-3d7b15519f67" />
+<img width="938" height="758" alt="menu" src="https://github.com/user-attachments/assets/a02af42e-9ee6-4bf0-83ae-2cc517fd43f0" />
+<img width="433" height="527" alt="elvui" src="https://github.com/user-attachments/assets/ea21cfa4-935a-4cba-a9fd-92224d1f119f" />
 
 ## 📸 **WDM map markers**
 
