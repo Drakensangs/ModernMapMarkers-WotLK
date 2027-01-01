@@ -553,11 +553,23 @@ end
 -- Highlight pulse
 -- ============================================================
 
+local PIN_CANVAS_RATIO = math_max(FIND_SIZE_MULTIPLIER, HOVER_SIZE_MULTIPLIER)
+
+-- The marker's frame keeps one fixed size, large enough for the biggest
+-- pulse, and the icon is drawn smaller or larger inside it. Resizing the
+-- frame itself on every frame of the pulse looks choppy.
 local function SetPinVisualSize(pin, size)
-	pin.texture:SetWidth(size)
-	pin.texture:SetHeight(size)
-	pin.highlight:SetWidth(size)
-	pin.highlight:SetHeight(size)
+	local canvas = pin.originalSize * PIN_CANVAS_RATIO
+	if pin.canvasSize ~= canvas then
+		pin.canvasSize = canvas
+		pin.texture:SetWidth(canvas)
+		pin.texture:SetHeight(canvas)
+		pin.highlight:SetWidth(canvas)
+		pin.highlight:SetHeight(canvas)
+	end
+	local half = 0.5 * canvas / size
+	pin.texture:SetTexCoord(0.5 - half, 0.5 + half, 0.5 - half, 0.5 + half)
+	pin.highlight:SetTexCoord(0.5 - half, 0.5 + half, 0.5 - half, 0.5 + half)
 end
 
 -- Pulses and fades out, then removes itself.
@@ -854,10 +866,10 @@ local function CreateMapPin(x, y, row)
 	pin.texture:SetTexture(TEXTURES[kind])
 	pin.highlight:SetTexture(TEXTURES[kind])
 	pin.highlight:SetAlpha(0)
+	pin.originalSize = size
 	SetPinVisualSize(pin, size)
 
 	local destCount = dest and type(dest[1]) == "table" and #dest or 0
-	pin.originalSize	= size
 	pin.markerName		= name
 	pin.markerDisplay	= displayName
 	pin.markerInfo		= row[INFO]

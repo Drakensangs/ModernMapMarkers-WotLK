@@ -18,7 +18,7 @@
 ## Title-zhTW: 現代地圖標記
 ## Notes-zhTW: 在世界地圖上顯示地城、團隊副本、世界首領、船隻、飛艇、地鐵和傳送門的位置。
 ## Author: Drakensangs
-## Version: 3.49
+## Version: 3.50
 ## OptionalDeps: Atlas, AtlasLoot, AtlasQuest, WDM, Questie-335, Mapster, ElvUI
 ## SavedVariablesPerCharacter: ModernMapMarkersDB
 

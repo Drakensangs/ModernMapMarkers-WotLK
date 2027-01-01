@@ -204,7 +204,7 @@ MMM_DefaultPoints = {
 		{"Ashenvale", 0.937, 0.355, {L["Emerald Dragon"], {845, 1338}}, "worldboss", "60", nil},
 		{"Feralas", 0.512, 0.108, {L["Emerald Dragon"], {849, 1369}}, "worldboss", "60", nil},
 		-- Transport
-		{"Durotar", 0.512, 0.135, nil, "zepp", "Horde", nil, {{2, "Tirisfal"}, {2, "Stranglethorn", L["Grom'gol"]}}},
+		{"Durotar", 0.512, 0.135, nil, "zepp", "Horde", nil, {{2, "Tirisfal"}, {2, "Stranglethorn", {781, 1198}}}},
 		{"Durotar", 0.415, 0.183, nil, "zepp", "Horde", nil, {{1, "ThunderBluff"}, {4, "BoreanTundra", {1264, 4131}}}},
 		{"ThunderBluff", 0.137, 0.257, nil, "zepp", "Horde", nil, {1, "Durotar"}},
 		{"Barrens", 0.636, 0.389, nil, "boat", "Neutral", nil, {2, "Stranglethorn", {781, 1196}}},
@@ -242,7 +242,7 @@ MMM_DefaultPoints = {
 		{0, 0.413, 0.638, {L["Emerald Dragon"], {849, 1369}}, "worldboss", "60"},
 		-- Transport
 		-- Durotar zeppelins to Tirisfal Glades & Grom'gol Base Camp
-		{0, 0.60, 0.476, nil, "zepp", "Horde", nil, {{2, 0, {2, "Tirisfal"}}, {2, 0, L["Grom'gol"]}}, {"d-t", "d-s"}},
+		{0, 0.60, 0.476, nil, "zepp", "Horde", nil, {{2, 0, {2, "Tirisfal"}}, {2, 0, {781, 1198}}}, {"d-t", "d-s"}},
 		-- Theramore boat to Menethil Harbor
 		{0, 0.598, 0.678, nil, "boat", "Alliance", nil, {2, 0, {841, 1262}}, "t-m"},
 		-- Ratchet boat to Booty Bay
@@ -304,11 +304,11 @@ MMM_DefaultPoints = {
 		{"Hinterlands", 0.632, 0.217, {L["Emerald Dragon"], {773, 1124}}, "worldboss", "60", nil},
 		-- Transport
 		{"Stormwind", 0.677, 0.325, nil, "tram", "Alliance", nil, {2, "Ironforge"}},
-		{"Ironforge", 0.762, 0.511, nil, "tram", "Alliance", nil, {2, "Stormwind", {150, 5275}}},
+		{"Ironforge", 0.762, 0.511, nil, "tram", "Alliance", nil, {2, "Stormwind", {388, 5020}}},
 		{"Wetlands", 0.051, 0.634, nil, "boat", "Alliance", nil, {1, "Dustwallow", {850, 1361}}},
 		{"Wetlands", 0.046, 0.572, nil, "boat", "Alliance", nil, {4, "HowlingFjord", L["Valgarde"]}},
 		{"Stranglethorn", 0.257, 0.73, nil, "boat", "Neutral", nil, {1, "Barrens", {750, 929}}},
-		{"Tirisfal", 0.606, 0.583, nil, "zepp", "Horde", nil, {{1, "Durotar"}, {2, "Stranglethorn", L["Grom'gol"]}, {4, "HowlingFjord", {1263, 4140}, "\n"}}},
+		{"Tirisfal", 0.606, 0.583, nil, "zepp", "Horde", nil, {{1, "Durotar"}, {2, "Stranglethorn", {781, 1198}}, {4, "HowlingFjord", {1263, 4140}, "\n"}}},
 		{"Stranglethorn", 0.312, 0.298, nil, "zepp", "Horde", nil, {{2, "Tirisfal"}, {1, "Durotar"}}},
 		{"Stormwind", 0.216, 0.562, nil, "boat", "Alliance", nil, {1, "Darkshore", {844, 1314}}},
 		{"Stormwind", 0.172, 0.251, nil, "boat", "Alliance", nil, {4, "BoreanTundra", {1264, 4132}}},
@@ -347,10 +347,10 @@ MMM_DefaultPoints = {
 		-- Booty Bay boat to Ratchet
 		{0, 0.418, 0.938, nil, "boat", "Neutral", nil, {1, 0, {750, 929}}, "r-b"},
 		-- Tirisfal Glades zeppelins to Durotar, Grom'gol Base Camp & Vengeance Landing
-		{0, 0.425, 0.328, nil, "zepp", "Horde", nil, {{nil, "zepp", "Horde", nil, {1, 0, {1, "Durotar"}}, "d-t"}, {nil, "zepp", "Horde", nil, {2, 0, L["Grom'gol"]}, "t-s"}, {nil, "zepp", "Horde", nil, {4, 0, {1263, 4140}, "\n"}, "t-v"}}},
+		{0, 0.425, 0.328, nil, "zepp", "Horde", nil, {{nil, "zepp", "Horde", nil, {1, 0, {1, "Durotar"}}, "d-t"}, {nil, "zepp", "Horde", nil, {2, 0, {781, 1198}}, "t-s"}, {nil, "zepp", "Horde", nil, {4, 0, {1263, 4140}, "\n"}, "t-v"}}},
 		-- Deeprun Tram
 		{0, 0.444, 0.724, nil, "tram", "Alliance", nil, {2, 0, {2, "Ironforge"}}, "s-i"},
-		{0, 0.481, 0.587, nil, "tram", "Alliance", nil, {2, 0, {150, 5275}}, "s-i"},
+		{0, 0.481, 0.587, nil, "tram", "Alliance", nil, {2, 0, {388, 5020}}, "s-i"},
 		-- Stormwind Harbor boats to Auberdine & Valiance Keep
 		{0, 0.416, 0.743, nil, "boat", "Alliance", nil, {{1, 0, {844, 1314}}, {4, 0, {1264, 4132}}}, {"a-s", "s-v"}},
 	},
